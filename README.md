@@ -41,15 +41,15 @@ This project (**Project ID: F26-15**, Track A: Research & Development) evaluates
 │   ├── hist_gradient_boosting.pkl      # Serialized HistGradientBoosting model
 │   └──  logistic_regression_pipeline.pkl # Serialized Logistic Regression pipeline
 ├── notebooks/                   # Step-by-step Jupyter notebooks for all phases
-│   ├── p2_.ipynb                # Phase 2: Data Cleaning, Preprocessing, WHO label & Covariate-Shift
-│   ├── F26-15-p3.ipynb          # Phase 3: Pipelines, Imputation Ablation, Multi-seed CV & WHO Model
-│   └── F26-15_phase4_simple.ipynb # Phase 4: Holdout Testing, Sensor Corruptions, Calibration & Conformal
+│   ├── PHASE_2.ipynb                # Phase 2: Data Cleaning, Preprocessing, WHO label & Covariate-Shift
+│   ├── PHASE_3.ipynb          # Phase 3: Pipelines, Imputation Ablation, Multi-seed CV & WHO Model
+│   └── PHASE_4.ipynb # Phase 4: Holdout Testing, Sensor Corruptions, Calibration & Conformal
 └── reports/                        # Deliverables across all project phases
-    ├── p1.pdf                   # Phase 1: Problem Definition & Research Proposal
-    ├── p2_.pdf                  # Phase 2: Data Acquisition & Preprocessing Report
-    ├── F26-15-p3.pdf            # Phase 3: Implementation & Execution Report
-    ├── Phase 4 Report Evaluation & Comparative Analysis.docx # Phase 4 Report
-    └──  p5 report.pdf            # Phase 5: Technical Synthesis Report
+    ├── PHASE_1.pdf                   # Phase 1: Problem Definition & Research Proposal
+    ├── PHASE_2.pdf                  # Phase 2: Data Acquisition & Preprocessing Report
+    ├── PHASE_3.pdf            # Phase 3: Implementation & Execution Report
+    ├── Phase_4.pdf # Phase 4 Report
+    └── PHASE_5.pdf            # Phase 5: Technical Synthesis Report
     
 ```
 
