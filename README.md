@@ -1,15 +1,15 @@
 # Uncertainty-Aware Water Potability Screening Under Noisy and Missing Sensor Data
 ### A Calibration, Robustness, and Ablation Study for Safety-Critical Deployment
 
-[![Course](https://img.shields.io/badge/Course-AI2002%20Artificial%20Intelligence-blue.svg)](https://nu.edu.pk/)
-[![Track](https://img.shields.io/badge/Track-Track%20A%20(R%26D)-green.svg)]()
-[![Project ID](https://img.shields.io/badge/Project%20ID-F26--15-orange.svg)]()
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-purple.svg)]()
+[![Course](Course-AI2002%20Artificial%20Intelligence]
+[![Track](Track-Track%20A%20(R%26D))]()
+[![Project ID](Project%20ID-F26--15)]()
+[![Python](Python-3.10%2B)]()
+
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 Automated water potability screening plays an essential role in municipal water delivery, residential filtration, and environmental monitoring. However, physical water quality sensors routinely suffer from telemetry failures, hardware fouling, and ambient noise. In safety-critical public health monitoring, prediction errors exhibit a fundamental **asymmetry of costs**:
 * **Dangerous Mistake (False Potable):** Predicting contaminated water as safe delivers pathogens or toxins to consumers, risking illness or death.
 * **Wasteful Mistake (False Non-Potable):** Predicting safe water as contaminated triggers redundant secondary filtration, incurring economic waste but safeguarding lives.
@@ -29,44 +29,33 @@ This project (**Project ID: F26-15**, Track A: Research & Development) evaluates
 
 ---
 
-## 🎥 Video Demonstration Link
-* **Video Link:** `[INSERT_YOUR_RECORDED_VIDEO_LINK_HERE]`
-
----
-
-## 📁 Repository Structure
+## Repository Structure
 ```text
 ├── F26_15_p6_finalreport.pdf    # Final compiled PDF report
 ├── F26-15_Final_Report.tex      # Full academic LaTeX source (IEEE format)
 ├── references.bib               # BibTeX citations database
-├── requirements.txt             # Python dependencies
 ├── README.md                    # Setup, reproduction instructions & project summary
-├── app.py                       # Interactive Streamlit UI (Live Demo & Bonus marks)
 ├── .gitignore                   # Git ignore file for Python & LaTeX
-├── scripts/
-│   ├── train_and_export_models.py # End-to-end zero-leakage training, CV & export script
-│   └── evaluate.py              # Holdout testing, error analysis & stress test suite
 ├── models/
 │   ├── random_forest_pipeline.pkl      # Serialized Random Forest model pipeline
 │   ├── hist_gradient_boosting.pkl      # Serialized HistGradientBoosting model
-│   ├── logistic_regression_pipeline.pkl# Serialized Logistic Regression pipeline
-│   └── model_metadata.json             # Benchmark performance & features metadata
+│   └──  logistic_regression_pipeline.pkl # Serialized Logistic Regression pipeline
 ├── notebooks/                   # Step-by-step Jupyter notebooks for all phases
 │   ├── p2_.ipynb                # Phase 2: Data Cleaning, Preprocessing, WHO label & Covariate-Shift
 │   ├── F26-15-p3.ipynb          # Phase 3: Pipelines, Imputation Ablation, Multi-seed CV & WHO Model
 │   └── F26-15_phase4_simple.ipynb # Phase 4: Holdout Testing, Sensor Corruptions, Calibration & Conformal
-└── docs/                        # Deliverables across all project phases
+└── reports/                        # Deliverables across all project phases
     ├── p1.pdf                   # Phase 1: Problem Definition & Research Proposal
     ├── p2_.pdf                  # Phase 2: Data Acquisition & Preprocessing Report
     ├── F26-15-p3.pdf            # Phase 3: Implementation & Execution Report
     ├── Phase 4 Report Evaluation & Comparative Analysis.docx # Phase 4 Report
-    ├── p5 report.pdf            # Phase 5: Technical Synthesis Report
-    └── Project.pdf              # Course project specification
+    └──  p5 report.pdf            # Phase 5: Technical Synthesis Report
+    
 ```
 
 ---
 
-## 📊 Key Experimental Findings
+## Key Experimental Findings
 
 ### 1. Multi-Seed 5-Fold Cross-Validation & Test Holdout ($N=656$)
 *Averaged across 3 random seeds (42, 100, 2024; 15 folds total per model):*
@@ -115,7 +104,7 @@ This project (**Project ID: F26-15**, Track A: Research & Development) evaluates
 
 ---
 
-## 🚀 Setup & Execution Guide
+## Setup & Execution Guide
 
 ### Prerequisites
 * Python 3.10+
@@ -139,15 +128,10 @@ python scripts/train_and_export_models.py
 python scripts/evaluate.py
 ```
 
-### Step 4: Launch Interactive Demonstration App (Bonus UI)
-```bash
-streamlit run app.py
-```
-*Opens an interactive browser screener where you can test live water parameters and simulate sensor dropouts.*
 
 ---
 
-## 📄 License & Academic Citation
+##  License & Academic Citation
 This project is submitted in partial fulfillment of the requirements for AI2002 at FAST-NUCES Lahore.
 ```bibtex
 @misc{f26_15_water_potability_2026,
