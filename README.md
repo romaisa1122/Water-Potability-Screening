@@ -1,10 +1,10 @@
 # Uncertainty-Aware Water Potability Screening Under Noisy and Missing Sensor Data
 ### A Calibration, Robustness, and Ablation Study for Safety-Critical Deployment
 
-[![Course](Course-AI2002%20Artificial%20Intelligence]
-[![Track](Track-Track%20A%20(R%26D))]()
-[![Project ID](Project%20ID-F26--15)]()
-[![Python](Python-3.10%2B)]()
+Course-AI2002 Artificial Intelligence
+Track-TrackA
+ProjectID-F26-15
+
 
 
 ---
