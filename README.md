@@ -31,26 +31,29 @@ This project (**Project ID: F26-15**, Track A: Research & Development) evaluates
 
 ## Repository Structure
 ```text
-├── F26_15_p6_finalreport.pdf    # Final compiled PDF report
 ├── F26-15_Final_Report.tex      # Full academic LaTeX source (IEEE format)
 ├── references.bib               # BibTeX citations database
 ├── README.md                    # Setup, reproduction instructions & project summary
+├── requirements.txt             # Python dependencies (scikit-learn 1.6.1 pinned)
 ├── .gitignore                   # Git ignore file for Python & LaTeX
+├── data/
+│   ├── water_potability.csv           # Raw Kaggle dataset (3,276 x 10)
+│   └── water_potability_cleaned.csv   # Cleaned dataset used by Phase 3 and 4
 ├── models/
-│   ├── random_forest_pipeline.pkl      # Serialized Random Forest model pipeline
-│   ├── hist_gradient_boosting.pkl      # Serialized HistGradientBoosting model
-│   └──  logistic_regression_pipeline.pkl # Serialized Logistic Regression pipeline
+│   ├── random_forest_pipeline.pkl         # Serialized Random Forest model pipeline
+│   ├── hist_gradient_boosting.pkl         # Serialized HistGradientBoosting model
+│   └── logistic_regression_pipeline.pkl   # Serialized Logistic Regression pipeline
 ├── notebooks/                   # Step-by-step Jupyter notebooks for all phases
-│   ├── PHASE_2.ipynb                # Phase 2: Data Cleaning, Preprocessing, WHO label & Covariate-Shift
-│   ├── PHASE_3.ipynb          # Phase 3: Pipelines, Imputation Ablation, Multi-seed CV & WHO Model
-│   └── PHASE_4.ipynb # Phase 4: Holdout Testing, Sensor Corruptions, Calibration & Conformal
-└── reports/                        # Deliverables across all project phases
-    ├── PHASE_1.pdf                   # Phase 1: Problem Definition & Research Proposal
-    ├── PHASE_2.pdf                  # Phase 2: Data Acquisition & Preprocessing Report
-    ├── PHASE_3.pdf            # Phase 3: Implementation & Execution Report
-    ├── Phase_4.pdf # Phase 4 Report
-    └── PHASE_5.pdf            # Phase 5: Technical Synthesis Report
-    
+│   ├── PHASE_2.ipynb            # Phase 2: Data Cleaning, Preprocessing, WHO label & Covariate-Shift
+│   ├── PHASE_3.ipynb            # Phase 3: Pipelines, Imputation Ablation, Multi-seed CV & WHO Model
+│   └── PHASE_4.ipynb            # Phase 4: Holdout Testing, Sensor Corruptions, Calibration & Conformal
+└── reports/                     # Deliverables across all project phases
+    ├── F26-15-p1.pdf            # Phase 1: Problem Definition & Research Proposal
+    ├── F26-15-p2.pdf            # Phase 2: Data Acquisition & Preprocessing Report
+    ├── F26-15-p3.pdf            # Phase 3: Implementation & Execution Report
+    ├── F26-15-p4.pdf            # Phase 4: Evaluation & Comparative Analysis Report
+    ├── p5 report.pdf            # Phase 5: Technical Synthesis Report
+    └── F26_15_p6.pdf            # Phase 6: Final compiled IEEE-format report
 ```
 
 ---
@@ -112,20 +115,24 @@ This project (**Project ID: F26-15**, Track A: Research & Development) evaluates
 
 ### Step 1: Clone Repository & Install Dependencies
 ```bash
-git clone https://github.com/RomaisaSajjad/F26-15-AI-Project.git
-cd F26-15-AI-Project
+git clone https://github.com/romaisa1122/Water-Potability-Screening.git
+cd Water-Potability-Screening
 pip install -r requirements.txt
 ```
 
-### Step 2: Train Pipelines and Export Serialized Models (.pkl)
-```bash
-python scripts/train_and_export_models.py
-```
-*Outputs: Evaluates 5-fold CV, tests on holdout, and exports `.pkl` files to `models/`.*
+### Step 2: Run the Notebooks
+The notebooks read their CSV files by file name, so run them from inside the `data/` folder
+(or copy the notebook next to the CSV). Run in this order:
+1. `notebooks/PHASE_2.ipynb` - cleaning, WHO label, covariate-shift split (reads `water_potability.csv`)
+2. `notebooks/PHASE_3.ipynb` - pipelines, imputation ablation, multi-seed CV (reads `water_potability_cleaned.csv`)
+3. `notebooks/PHASE_4.ipynb` - holdout test, corruptions, calibration, conformal (reads `water_potability_cleaned.csv`)
 
-### Step 3: Run Evaluation, Permutation Importance & Stress Tests
-```bash
-python scripts/evaluate.py
+### Running on Google Colab
+Add this as the first cell of each notebook, then restart the runtime and run all cells:
+```python
+!git clone https://github.com/romaisa1122/Water-Potability-Screening.git
+%cd Water-Potability-Screening/data
+!pip install -q scikit-learn==1.6.1
 ```
 
 
