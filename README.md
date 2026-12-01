@@ -18,7 +18,7 @@ This project (**Project ID: F26-15**, Track A: Research & Development) evaluates
 
 ---
 
-## 👥 Group Members (F26-15)
+## Group Members (F26-15)
 * **Romaisa Sajjad** (24L-2608) — *Group Lead*
 * **Aliyah Rasheed** (24L-2544)
 * **Aima Shakeel** (24L-2531)
